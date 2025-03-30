@@ -1,0 +1,12 @@
+- [speicher](Home)
+- Functions
+  - [Err](Err)
+  - [Read](Read)
+  - [ReadE](ReadE)
+  - [Write](Write)
+  - [WriteE](WriteE)
+- Types
+  - [List](List)
+  - [Map](Map)
+  - [MapRangeEl](MapRangeEl)
+  - [Store](Store)
