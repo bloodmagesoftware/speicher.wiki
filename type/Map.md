@@ -44,6 +44,15 @@ It returns true if the key exists.
 func Has(key string) bool
 ```
 
+### Iterate
+
+Iterate iterates over the Map and calls the provided function for each element.
+
+
+```go
+func Iterate(yield func(key string, value T) bool)
+```
+
 ### Lock
 
 Lock acquires the write lock for the data store to allow safe updates.

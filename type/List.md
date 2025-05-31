@@ -54,6 +54,15 @@ If no element is found, the bool result will be false.
 func Get(index int) (T, bool)
 ```
 
+### Iterate
+
+Iterate iterates over the List and calls the provided function for each element.
+
+
+```go
+func Iterate(yield func(v T) bool)
+```
+
 ### Len
 
 Len returns the number of elements currently in the List.
