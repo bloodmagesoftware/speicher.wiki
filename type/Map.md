@@ -4,6 +4,15 @@ CRUD operations, predicate-based search, and iteration functionality.
 
 ## Methods
 
+### Delete
+
+Delete removes the element associated with the given key.
+
+
+```go
+func Delete(key string)
+```
+
 ### Find
 
 Find searches for an element that satisfies the given predicate.
